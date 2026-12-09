@@ -78,3 +78,7 @@ https://notebook.google.com/notebook/9cd052c0-ba0a-446e-ab35-8f50933b33fd
 > A elasticidade mede o quanto consumidores e produtores reagem às variações de preço, influenciando a intensidade dos ajustes de mercado."
 
 **Fontes usadas:** Hal Varian - Microeconomia, Principles of Economics - N. Gregory Mankiw, Microeconomics - Wikipedia, 9. Supply and DemandConsumer/Producer Surplus - MIT Lecture (youtube), Dicionário de Economia - Paulo Sandroni
+
+
+Mapa Mental gerado pela AI sobre IS-LM: https://notebooklm.link.google/7XClg7RG3cVB
+Mapa Mental gerado pela AI sobre Oferta e Demanda: https://notebooklm.link.google/7XClg7RG3cVB
